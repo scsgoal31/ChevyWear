@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">ChevyWear</string>
+
+    <!-- Controls screen -->
+    <string name="controls_title">Silverado</string>
+    <string name="controls_remote_start">Remote Start</string>
+    <string name="controls_remote_start_sub">Start engine</string>
+    <string name="controls_remote_start_running">Engine started</string>
+    <string name="controls_cancel_start">Cancel Start</string>
+    <string name="controls_lock">Lock</string>
+    <string name="controls_unlock">Unlock</string>
+    <string name="controls_horn_lights">Horn + Lights</string>
+    <string name="controls_stop_alert">Stop Alert</string>
+    <string name="controls_waiting_truck">Waiting for truck…</string>
+    <string name="controls_not_configured_title">Setup Needed</string>
+    <string name="controls_not_configured_body">Swipe right to Backend Settings to set URL &amp; token.</string>
+    <string name="controls_last_error">Command Failed</string>
+    <string name="controls_confirm_start_title">Start Silverado?</string>
+    <string name="controls_confirm_start_body">Send remote start command to your truck.</string>
+    <string name="controls_confirm_unlock_title">Unlock Doors?</string>
+    <string name="controls_confirm_unlock_body">Send remote unlock command to your truck.</string>
+
+    <!-- Status screen -->
+    <string name="status_title">Vehicle Status</string>
+    <string name="status_refresh">Refresh</string>
+    <string name="status_refreshing">Refreshing…</string>
+    <string name="status_fuel_title">Fuel</string>
+    <string name="status_oil_title">Oil Life</string>
+    <string name="status_tires_title">Tire Pressure</string>
+    <string name="status_odometer_title">Odometer</string>
+    <string name="status_empty_title">No Data Yet</string>
+    <string name="status_empty_body">Tap Refresh below to fetch live diagnostics from your truck.</string>
+    <string name="status_error_title">Refresh Failed</string>
+    <string name="status_tire_fl">FL</string>
+    <string name="status_tire_fr">FR</string>
+    <string name="status_tire_rl">RL</string>
+    <string name="status_tire_rr">RR</string>
+    <string name="status_psi_unit">PSI</string>
+    <string name="status_miles_unit">mi</string>
+    <string name="status_range_format">%1$d mi range</string>
+    <string name="status_updated_prefix">Updated %1$s</string>
+    <string name="status_unavailable">--</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Backend</string>
+    <string name="settings_backend_url">Backend URL</string>
+    <string name="settings_bearer_token">Bearer Token</string>
+    <string name="settings_not_set">Not set</string>
+    <string name="settings_invalid_url">Invalid URL</string>
+    <string name="settings_test_connection">Test</string>
+    <string name="settings_testing">Testing…</string>
+    <string name="settings_reset_defaults">Reset Defaults</string>
+    <string name="settings_enter_url_prompt">Enter backend URL</string>
+    <string name="settings_enter_token_prompt">Enter bearer token</string>
+    <string name="settings_status_checking">Checking…</string>
+    <string name="settings_status_contacting">Contacting server</string>
+    <string name="settings_status_connected">Connected</string>
+    <string name="settings_status_auth_needed">Auth Issue</string>
+    <string name="settings_status_error">Connection Error</string>
+
+    <!-- Wear OS 7 Widget -->
+    <string name="widget_label">Silverado Quick Controls</string>
+    <string name="widget_description">Remote start and lock your 2025 Chevy Silverado.</string>
+
+    <!-- Fuel Level Complication -->
+    <string name="complication_fuel_label">Silverado Fuel</string>
+    <string name="complication_fuel_content_desc">Silverado fuel level</string>
+
+    <!-- Remote Start Complication -->
+    <string name="complication_start_label">Start Silverado</string>
+    <string name="complication_start_content_desc">Remote start Silverado</string>
+    <string name="complication_start_short_idle">Start</string>
+    <string name="complication_start_short_running">On</string>
+    <string name="complication_start_long_idle">Start Silverado</string>
+    <string name="complication_start_long_running">Silverado Running</string>
+</resources>

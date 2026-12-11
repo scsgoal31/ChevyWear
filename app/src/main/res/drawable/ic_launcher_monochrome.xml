@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Ignition Power Ring -->
+    <path
+        android:pathData="M69.58,32.56 A26.5,26.5 0 1,1 38.42,32.56"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.2" />
+
+    <!-- Ignition Power Stem -->
+    <path
+        android:pathData="M54,23.2 L54,33.4"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.4" />
+
+    <!-- Monochrome Pickup Truck Silhouette (with windshield & grille cutouts) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M43.2,41.6 L64.8,41.6 C66.0,41.6 67.0,42.3 67.4,43.4 L69.6,50.0 C70.8,50.3 71.7,51.4 71.7,52.7 L71.7,61.6 C71.7,62.8 70.7,63.8 69.5,63.8 L69.8,63.8 L69.8,66.9 C69.8,67.7 69.1,68.4 68.3,68.4 L65.1,68.4 C64.3,68.4 63.6,67.7 63.6,66.9 L63.6,63.8 L44.4,63.8 L44.4,66.9 C44.4,67.7 43.7,68.4 42.9,68.4 L39.7,68.4 C38.9,68.4 38.2,67.7 38.2,66.9 L38.2,63.8 L38.5,63.8 C37.3,63.8 36.3,62.8 36.3,61.6 L36.3,52.7 C36.3,51.4 37.2,50.3 38.4,50.0 L40.6,43.4 C41.0,42.3 42.0,41.6 43.2,41.6 Z M43.8,43.7 C43.2,43.7 42.7,44.1 42.5,44.6 L40.9,49.4 L67.1,49.4 L65.5,44.6 C65.3,44.1 64.8,43.7 64.2,43.7 Z M45.0,53.2 C44.2,53.2 43.6,53.8 43.6,54.6 L43.6,58.2 C43.6,59.0 44.2,59.6 45.0,59.6 L63.0,59.6 C63.8,59.6 64.4,59.0 64.4,58.2 L64.4,54.6 C64.4,53.8 63.8,53.2 63.0,53.2 Z" />
+</vector>

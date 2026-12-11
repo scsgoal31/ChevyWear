@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Ignition Power Ring (open at top for power stem) -->
+    <path
+        android:pathData="M69.58,32.56 A26.5,26.5 0 1,1 38.42,32.56"
+        android:strokeColor="#FFF59E0B"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.2" />
+
+    <!-- Ignition Power Stem (12 o'clock) -->
+    <path
+        android:pathData="M54,23.2 L54,33.4"
+        android:strokeColor="#FFFBBF24"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.4" />
+
+    <!-- Pickup Truck Side Mirrors -->
+    <path
+        android:fillColor="#FFCBD5E1"
+        android:pathData="M35.4,47.8 h3.2 a0.8,0.8 0 0,1 0.8,0.8 v1.4 a0.8,0.8 0 0,1 -0.8,0.8 h-3.2 a0.8,0.8 0 0,1 -0.8,-0.8 v-1.4 a0.8,0.8 0 0,1 0.8,-0.8 z" />
+    <path
+        android:fillColor="#FFCBD5E1"
+        android:pathData="M69.4,47.8 h3.2 a0.8,0.8 0 0,1 0.8,0.8 v1.4 a0.8,0.8 0 0,1 -0.8,0.8 h-3.2 a0.8,0.8 0 0,1 -0.8,-0.8 v-1.4 a0.8,0.8 0 0,1 0.8,-0.8 z" />
+
+    <!-- Pickup Truck Cab Roof & A-Pillars -->
+    <path
+        android:fillColor="#FFF1F5F9"
+        android:pathData="M43.2,41.6 L64.8,41.6 C66.0,41.6 67.0,42.3 67.4,43.4 L69.8,50.5 L38.2,50.5 L40.6,43.4 C41.0,42.3 42.0,41.6 43.2,41.6 Z" />
+
+    <!-- Windshield Cutout -->
+    <path
+        android:fillColor="#FF1E293B"
+        android:pathData="M43.8,43.7 L64.2,43.7 C64.8,43.7 65.3,44.1 65.5,44.6 L67.1,49.4 L40.9,49.4 L42.5,44.6 C42.7,44.1 43.2,43.7 43.8,43.7 Z" />
+
+    <!-- Pickup Truck Tires -->
+    <path
+        android:fillColor="#FF94A3B8"
+        android:pathData="M38.2,62.8 h6.2 v4.1 a1.5,1.5 0 0,1 -1.5,1.5 h-3.2 a1.5,1.5 0 0,1 -1.5,-1.5 z" />
+    <path
+        android:fillColor="#FF94A3B8"
+        android:pathData="M63.6,62.8 h6.2 v4.1 a1.5,1.5 0 0,1 -1.5,1.5 h-3.2 a1.5,1.5 0 0,1 -1.5,-1.5 z" />
+
+    <!-- Main Truck Hood & Front Body -->
+    <path
+        android:fillColor="#FFF8FAFC"
+        android:pathData="M39.0,50.0 L69.0,50.0 C70.5,50.0 71.7,51.2 71.7,52.7 L71.7,61.6 C71.7,62.8 70.7,63.8 69.5,63.8 L38.5,63.8 C37.3,63.8 36.3,62.8 36.3,61.6 L36.3,52.7 C36.3,51.2 37.5,50.0 39.0,50.0 Z" />
+
+    <!-- Wide Front Grille Recess -->
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M45.0,52.8 L63.0,52.8 C63.8,52.8 64.4,53.4 64.4,54.2 L64.4,58.6 C64.4,59.4 63.8,60.0 63.0,60.0 L45.0,60.0 C44.2,60.0 43.6,59.4 43.6,58.6 L43.6,54.2 C43.6,53.4 44.2,52.8 45.0,52.8 Z" />
+
+    <!-- Clean Horizontal Grille Slats -->
+    <path
+        android:pathData="M45.6,55.2 L62.4,55.2"
+        android:strokeColor="#FF94A3B8"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.2" />
+    <path
+        android:pathData="M45.6,57.7 L62.4,57.7"
+        android:strokeColor="#FF94A3B8"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.2" />
+
+    <!-- Warm Gold LED Headlights -->
+    <path
+        android:fillColor="#FFFBBF24"
+        android:pathData="M38.4,53.4 h3.6 a0.8,0.8 0 0,1 0.8,0.8 v1.8 a0.8,0.8 0 0,1 -0.8,0.8 h-3.6 a0.8,0.8 0 0,1 -0.8,-0.8 v-1.8 a0.8,0.8 0 0,1 0.8,-0.8 z" />
+    <path
+        android:fillColor="#FFFBBF24"
+        android:pathData="M66.0,53.4 h3.6 a0.8,0.8 0 0,1 0.8,0.8 v1.8 a0.8,0.8 0 0,1 -0.8,0.8 h-3.6 a0.8,0.8 0 0,1 -0.8,-0.8 v-1.8 a0.8,0.8 0 0,1 0.8,-0.8 z" />
+
+    <!-- Lower Bumper Accent -->
+    <path
+        android:fillColor="#FFCBD5E1"
+        android:pathData="M38.5,61.4 L69.5,61.4 C70.1,61.4 70.6,61.9 70.6,62.5 C70.6,63.1 70.1,63.6 69.5,63.6 L38.5,63.6 C37.9,63.6 37.4,63.1 37.4,62.5 C37.4,61.9 37.9,61.4 38.5,61.4 Z" />
+</vector>
