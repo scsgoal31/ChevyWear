@@ -15,3 +15,8 @@ local.properties
 /captures
 .externalNativeBuild
 .cxx
+app/release/
+*.apk
+*.aab
+*.jks
+*.keystore
